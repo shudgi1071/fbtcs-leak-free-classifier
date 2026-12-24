@@ -1,0 +1,11 @@
+# Ignore private patient data and generated local run outputs
+data/private/
+*.xlsx
+*.xls
+*.sav
+*.mat
+results/
+__pycache__/
+*.pyc
+.DS_Store
+.env
