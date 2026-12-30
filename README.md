@@ -81,7 +81,7 @@ Optional Supplement `Clin-11` columns: `Age_At_Onset_Years`, `ASM_Count`, `Hande
 - `fbtcs_pipeline/svm_leak_free.py`: leak-free balanced linear L2 squared-hinge SVM rerun (`10 x 5` default)
 - `generate_synthetic_demo.py`: synthetic dataset generator (clearly labeled, zero patient data)
 - `run_analysis.py`: unified CLI entry point
-- `DATA_AVAILABILITY_AND_APPROVALS.md`: draft *Brain Communications* Data availability statement, co-author approval checklist, and *Human Brain Mapping* comparison
+- `DATA_AVAILABILITY_AND_APPROVALS.md`: draft *Annals of Neurology* Data Availability statement, co-author approval checklist, and comparison with *Human Brain Mapping* and *Brain Communications*
 - `LICENSE`: MIT License template (placeholder copyright holder pending co-author approval)
 
 ## Synthetic Data Notice
